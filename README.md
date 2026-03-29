@@ -1,16 +1,43 @@
-## Hi there 👋
+# Косолапкин Родион
+## Android Developer/Андроид-разработчик
 
-<!--
-**Rodion2236/Rodion2236** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📱 Разработка приложений под Android | Kotlin
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Технологический стек
+
+**Язык и основы:**
+- Kotlin, Coroutines, Flow
+
+**Архитектура:**
+- MVVM, Clean Architecture, Repository Pattern
+
+**Dependency Injection:**
+- Hilt (Dagger)
+
+**Сеть и данные:**
+- Retrofit 2, OkHttp 3, Gson
+- Room, Paging 3
+
+**UI и медиа:**
+- Material Design 3
+- Glide, Media3 (ExoPlayer)
+
+**Дополнительно:**
+- Firebase (Firestore, FCM)
+- Yandex MapKit
+
+---
+
+### 📬 Контакты
+
+- 
+- **Telegram:** t.me/@Rodion_2236
+- **Email:** kosolapkinr@gmail.com
+
+---
+
+### 💼 Проекты
+
+*Здесь скоро появятся описание моих работ.*
